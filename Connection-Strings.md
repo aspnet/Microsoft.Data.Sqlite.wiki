@@ -6,12 +6,12 @@ The following options are available on connection strings.
  
    The filepath to the SQLite database or the SQLite URI.
 
-   When a relative path is used, the base for the relative path is determined from:
+   When a relative path is used, the base for the relative path is determined in the following order:
 
     1. The ADO.NET data directory
         - .NET Framework: `System.AppDomain.CurrentDomain.GetData("DataDirectory")`
         - All other runtimes: `System.Environment.GetVariable("ADONET_DATA_DIR")`
-    2. (Universal Windows Apps only) The "LocalFolder" path. i.e. `Windows.Storage.ApplicationData.Current.LocalFolder.Path`
+    2. (Universal Windows Apps only) The "LocalFolder" path. i.e. `Windows.Storage.ApplicationData.Current.LocalFolder.Path`.
     3. The application base directory
         - .NET Framework: `System.AppDomain.CurrentDomain.BaseDirectory`
         - All other runtimes: `System.AppContext.BaseDirectory`
