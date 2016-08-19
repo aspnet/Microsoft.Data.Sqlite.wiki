@@ -1,4 +1,4 @@
-We recommend you use `Microsoft.Data.Sqlite.SqliteConnectionStringBuilder` to explore available connection string options.
+> Tip: you can use `Microsoft.Data.Sqlite.SqliteConnectionStringBuilder` to explore available connection string options.
 
 The following options are available on connection strings.
 
