@@ -1,1 +1,1 @@
-Microsoft.Data.Sqlite provides SQLite implementations of the System.Data.Common interfaces. It is designed to work with the native, C library "sqlite3" on all platforms where .NET Core and .NET Framework are supported, including Windows, Linux, macOS, and others.
+Microsoft.Data.Sqlite provides SQLite implementations of the System.Data.Common interfaces. It is designed to work with the native SQLite library on all platforms where .NET Standard is supported, including Windows, Linux, macOS, and others.
