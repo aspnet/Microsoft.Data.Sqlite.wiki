@@ -6,18 +6,6 @@ The following options are available on connection strings.
  
    The filepath to the SQLite database or the SQLite URI.
 
-   When a relative path is used, the base for the relative path is determined from:
-
-    1. The ADO.NET data directory
-        - .NET Framework: `System.AppDomain.CurrentDomain.GetData("DataDirectory")`
-        - All other runtimes: `System.Environment.GetVariable("ADONET_DATA_DIR")`
-    2. If data directory is not specified, then use the application directory instead:
-        - .NET Framework: `System.AppDomain.CurrentDomain.BaseDirectory`
-        - Universal Windows Apps: `Windows.Storage.ApplicationData.Current.LocalFolder.Path`
-        - All other runtimes: `System.AppContext.BaseDirectory`
-
-    When a SQLite URI format is specified, the connection does not attempt to adjust relative file paths.
-
     Examples:
 
     - `"Filename=./my_database.db"` Relative file path.
@@ -43,7 +31,7 @@ The following options are available on connection strings.
 
     Determines the cache mode used by the connection. Available values:
 
-    - `Default` (default). Uses the default cache mode. (Depends on how [SQLite was compiled]().)
+    - `Default` (default). Uses the default cache mode. (Depends on how SQLite was compiled.)
     - `Private` Each conneciton uses a private cache.
     - `Shared` Connections share a cache. This mode can change the behavior of transaction and table locking.
 
